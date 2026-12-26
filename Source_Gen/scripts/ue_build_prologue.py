@@ -652,9 +652,8 @@ if __name__ == '__main__':
         if 'g' in STEPS or 'a' in STEPS:
             import_meshes()
             import_audio()
-        EAL.save_directory('/Game', False, True)
+        for d in ('Tex', 'Mat', 'Mesh', 'Audio'): EAL.save_directory('/Game/' + d, False, True)   # not Maps: those are in git
         if 'l' in STEPS: build_prologue_level()
-        EAL.save_directory('/Game', False, True)
         print('DONE_OK')
     except Exception:
         import traceback
