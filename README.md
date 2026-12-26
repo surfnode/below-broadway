@@ -54,8 +54,18 @@ UE_ROOT=/path/to/UE_5.9 ./play_prologue.sh
 | Show controls | H or Tab | View |
 | Jump to scene 1, 2 or 3 | 1, 2, 3 | |
 
-## Credits and licence
+## Licence
 
-Recorded sounds are CC0; sources are in `Source_Gen/audio_src/CREDITS.md`. Voices are synthetic (Kokoro text-to-speech) and imitate no real person.
+Build on it, change it, publish it, sell it. Just give credit.
 
-No licence has been chosen for the game itself yet. Until there is one, ask the owner before publishing or selling something made from it.
+| What | Licence |
+|---|---|
+| Code and scripts: `Source/`, `Config/`, the scripts in `Source_Gen/scripts/` and the main folder | [MIT](LICENSE) |
+| Story, dialogue, guides, models, textures, maps, images, and the sounds and voices in `Source_Gen/audio/` | [CC BY 4.0](LICENSE-CONTENT) |
+| Original recordings in `Source_Gen/audio_src/` | CC0 (public domain), listed in [CREDITS.md](Source_Gen/audio_src/CREDITS.md) |
+
+Characters and models that the scripts generate are CC BY 4.0 too. A credit line you can use:
+
+> Based on "Below Broadway" by surfnode (https://github.com/surfnode/below-broadway), CC BY 4.0. Changes were made.
+
+Unreal Engine is not included and has its own licence from Epic Games. Voices are synthetic (Kokoro text-to-speech) and imitate no real person. If you send changes to this repository, you agree to share them under these same licences.

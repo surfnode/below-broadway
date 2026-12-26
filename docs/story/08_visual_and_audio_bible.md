@@ -171,7 +171,7 @@ Rather than repetitive static .wav loops, build procedural MetaSound Sources dri
 
 # 7. Vertical Slice (Prologue + Ch. 1) Visual & Audio Production Checklist
 
-Everything needed to assemble a finished, festival/grant-grade Prologue + Chapter 1 (*The Cage & The Apron*) vertical slice in Unreal Engine 5.9:
+Everything needed to assemble a finished Prologue + Chapter 1 (*The Cage & The Apron*) vertical slice in Unreal Engine 5.9:
 
 ## Priority Visual & Animation Assets
 

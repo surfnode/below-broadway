@@ -371,6 +371,6 @@ return EEndingBranch::EndingC_WhatStaysInTheDark;
 
 - Complete *01 — The Cage & The Apron* end-to-end (~35–45 minutes runtime).
 
-- Package as a self-contained, high-polish executable targeted for festival juries, grant committees (Epic MegaGrants), and publisher pitching.
+- Package as a self-contained, high-polish executable.
 
 - Profile draw calls, Nanite streaming budgets, and Lumen software ray-tracing pools to guarantee locked 60 FPS on mid-tier hardware before greenlighting the remaining chapter pipeline.

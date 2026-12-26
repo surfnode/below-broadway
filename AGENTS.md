@@ -21,4 +21,6 @@ Below Broadway is an Unreal Engine 5.9 C++ game with a playable prologue. People
 - A crash in the first ten frames of a playtest is a known problem of the test harness, which retries it.
 - Paths can contain spaces, so quote them. Never commit personal paths, keys, or sounds and models without a known licence.
 
+**Licence:** code is MIT, story and art are CC BY 4.0 (see the README). Keep the credit to Below Broadway in anything built from it.
+
 **Tone:** camera low, animals never speak, people are treated with dignity.
