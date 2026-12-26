@@ -30,7 +30,7 @@ Only the prologue is built. The chapters in `docs/story/` are plans, and some te
 You need Linux, Unreal Engine 5.9, Python 3.11 or newer with `venv`, and a graphics card that runs Unreal with Vulkan. It was made and tested on Linux only. The code is ordinary Unreal C++, but the helper scripts are Linux shell scripts, so Windows and Mac need their own versions.
 
 ```bash
-git clone <this repository>
+git clone https://github.com/surfnode/below-broadway.git
 cd below-broadway
 UE_ROOT=/path/to/UE_5.9 ./setup.sh     # makes the characters, compiles, imports everything
 UE_ROOT=/path/to/UE_5.9 ./play_prologue.sh

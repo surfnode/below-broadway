@@ -1,7 +1,7 @@
 # Below Broadway — UE5.9 Technical Architecture & Xbox Tactile Spec
 
 **Target Engine:** Unreal Engine 5.9 (Native Linux Vulkan / Windows DX12 parity)
-**Target Hardware Baseline:** Consumer 16 GB VRAM GPU (16 GB VRAM) — Locked 60 FPS @ 1440p (TSR / DLSS Quality)
+**Target Hardware Baseline:** Consumer GPU with 16 GB VRAM — Locked 60 FPS @ 1440p (TSR / DLSS Quality)
 **Primary Input Device:** Xbox Wireless Controller / Xbox Series X|S Controller (Enhanced Input + 4-Channel Force Feedback with automatic Linux 2-motor fallback)
 Realism Mandate: Zero arcade polish, zero floating capsules, zero neon "detective vision." Every inch of concrete, every paw step, every bite on a wire, and every vibration through the controller must feel heavy, physical, and real.
 
