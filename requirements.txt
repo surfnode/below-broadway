@@ -1,0 +1,5 @@
+# Asset generators (Source_Gen/scripts). dialogue.py also needs kokoro-onnx and soundfile.
+numpy>=2.0
+scipy>=1.14
+pillow>=10
+scikit-image>=0.24

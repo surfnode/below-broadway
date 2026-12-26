@@ -1,0 +1,9 @@
+[(3, 'shot', 'cage_player'),
+ (5, 'cam', (120, 20, 120), (212, 115, 115), 26),
+ (6, 'shot', 'w_back'),
+ (6.1, 'cam', (20, -10, 150), (120, -40, 130), 30),
+ (6.2, 'py', "[a.start_performance() for a in unreal.GameplayStatics.get_all_actors_of_class(rat, unreal.BBHumanBootActor) if a.get_editor_property('human_name')=='HumanWorker']"),
+ (9.6, 'shot', 'w_walk'),
+ (12.4, 'shot', 'w_slap'),
+ (14, 'shot', 'w_peer'),
+ (14.1, 'quit')]

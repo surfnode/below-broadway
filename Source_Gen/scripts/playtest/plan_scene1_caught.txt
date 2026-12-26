@@ -1,0 +1,11 @@
+[(3, 'tp', (20, 15.2, 95), 0),
+ (3.6, 'hold', [('IA_Jaw', 1, 0)]),
+ (6.4, 'py', "print('BBPOS','t6.4','latch',round(d.cage_corner_latch.get_progress_alpha(),2),'noise',round(d.noise_level,2),'caught',d.times_caught,'crumbs',d.crumbs_found,'/',d.crumbs_total,str(d.current_scene))"),
+ (8, 'py', "print('BBPOS','t8','latch',round(d.cage_corner_latch.get_progress_alpha(),2),'noise',round(d.noise_level,2),'caught',d.times_caught,'crumbs',d.crumbs_found,'/',d.crumbs_total,str(d.current_scene))"),
+ (10, 'py', "print('BBPOS','t10','latch',round(d.cage_corner_latch.get_progress_alpha(),2),'noise',round(d.noise_level,2),'caught',d.times_caught,'crumbs',d.crumbs_found,'/',d.crumbs_total,str(d.current_scene))"),
+ (11.5, 'py', "print('BBPOS','t11.5','latch',round(d.cage_corner_latch.get_progress_alpha(),2),'noise',round(d.noise_level,2),'caught',d.times_caught,'crumbs',d.crumbs_found,'/',d.crumbs_total,str(d.current_scene))"),
+ (12.2, 'py', "print('BBPOS','t12.2','latch',round(d.cage_corner_latch.get_progress_alpha(),2),'noise',round(d.noise_level,2),'caught',d.times_caught,'crumbs',d.crumbs_found,'/',d.crumbs_total,str(d.current_scene))"),
+ (13, 'py', "print('BBPOS','t13','latch',round(d.cage_corner_latch.get_progress_alpha(),2),'noise',round(d.noise_level,2),'caught',d.times_caught,'crumbs',d.crumbs_found,'/',d.crumbs_total,str(d.current_scene))"),
+ (14, 'py', "print('BBPOS','t14','latch',round(d.cage_corner_latch.get_progress_alpha(),2),'noise',round(d.noise_level,2),'caught',d.times_caught,'crumbs',d.crumbs_found,'/',d.crumbs_total,str(d.current_scene))"),
+ (15.5, 'py', "print('BBPOS','t15.5','latch',round(d.cage_corner_latch.get_progress_alpha(),2),'noise',round(d.noise_level,2),'caught',d.times_caught,'crumbs',d.crumbs_found,'/',d.crumbs_total,str(d.current_scene))"),
+ (15.6, 'quit')]
